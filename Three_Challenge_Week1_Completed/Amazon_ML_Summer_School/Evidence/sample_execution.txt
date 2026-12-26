@@ -1,0 +1,22 @@
+AMAZON ML SUMMER SCHOOL – SAMPLE EXECUTION LOG
+
+Day 3 input:
+Student name: Anu
+First mark: 80
+Second mark: 90
+
+Day 3 output:
+Name: Anu
+First mark: 80.0
+Second mark: 90.0
+Total: 170.0
+Average: 85.0
+Passed: True
+Data types: str, float, float, bool
+
+Day 4 output:
+14 is Even
+-5 is Negative
+Sum from 1 to 5: 15
+Table of 3: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30
+Vowels in 'Amazon': 3

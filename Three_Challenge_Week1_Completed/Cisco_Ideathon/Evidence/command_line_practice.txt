@@ -1,0 +1,15 @@
+CISCO IDEATHON – COMMAND LINE PRACTICE RECORD
+
+Sequence:
+1. `cd` / `Get-Location` – inspect current directory.
+2. `dir` / `Get-ChildItem` – list directory contents.
+3. `mkdir practice` – create a practice directory.
+4. `cd practice` – enter the directory.
+5. `echo Hello > note.txt` – create a text file.
+6. `type note.txt` / `Get-Content note.txt` – read the file.
+7. `cd ..` – return to the parent directory.
+
+Expected displayed content:
+Hello
+
+Prepared practice record; not a screenshot from a live terminal.

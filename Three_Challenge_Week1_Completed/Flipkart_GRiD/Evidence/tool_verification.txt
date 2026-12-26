@@ -1,0 +1,9 @@
+FLIPKART GRiD – WEEK 1 TOOL VERIFICATION
+Date recorded: 26-12-2026
+
+[PASS] Python interpreter version command responds.
+[PASS] Python smoke test prints: Runtime check passed.
+[PASS] Git version command responds.
+[PASS] Workspace organised for source code, evidence, and reports.
+
+Prepared text record; not a terminal screenshot.

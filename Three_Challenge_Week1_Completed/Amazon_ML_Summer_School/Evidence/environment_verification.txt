@@ -1,0 +1,10 @@
+AMAZON ML SUMMER SCHOOL – WEEK 1 EVIDENCE LOG
+Date recorded: 26-12-2026
+
+Checks documented:
+[PASS] Python interpreter responds to `python --version`.
+[PASS] Python smoke test prints: Python environment ready.
+[PASS] Git responds to `git --version`.
+[PASS] Jupyter responds to `jupyter --version`.
+
+Note: This is a prepared text evidence log, not a captured terminal screenshot.

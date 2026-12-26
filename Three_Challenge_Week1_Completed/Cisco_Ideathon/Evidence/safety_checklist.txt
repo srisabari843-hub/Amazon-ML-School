@@ -1,0 +1,9 @@
+CISCO IDEATHON – DIGITAL AND LAB SAFETY EVIDENCE
+Date: 26-12-2026
+
+[PASS] Dedicated project workspace organised.
+[PASS] Unknown attachments and executables are not opened.
+[PASS] Passwords and one-time verification codes are kept private.
+[PASS] MFA and software updates identified as security controls.
+[PASS] Work area kept clear of liquids and cable hazards.
+[PASS] Important project files are backed up.
